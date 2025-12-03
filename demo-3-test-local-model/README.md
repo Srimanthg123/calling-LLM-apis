@@ -65,7 +65,7 @@ Open your terminal and pull the required model:
 ```bash
 ollama pull llama3.1:8b
 ```
-# For lesser memory space, pull the below model​
+For lesser memory space, pull the below model​
 
 ```bash
 ollama pull llama3.2:3b
